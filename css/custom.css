@@ -1,0 +1,262 @@
+/* custom.css — Rosen & Silver KG Investment Partners */
+/* Дополнительные стили / Additional styles */
+
+/* ============================================
+   WhatsApp плавающая кнопка / WhatsApp floating button
+   ============================================ */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+}
+@media (max-width: 479px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+  }
+  .whatsapp-float svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ============================================
+   FAQ секция / FAQ section
+   ============================================ */
+.section-faq {
+  background-color: #1a1a1a;
+  padding: 5rem 0;
+}
+.faq-list {
+  max-width: 800px;
+  margin: 3rem auto 0;
+}
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #fff;
+  font-family: Inter, sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  padding: 1.25rem 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color 0.2s;
+}
+.faq-question:hover {
+  color: #c9a96e;
+}
+.faq-icon {
+  font-size: 1.5rem;
+  font-weight: 300;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  color: #c9a96e;
+}
+.faq-question[aria-expanded="true"] .faq-icon {
+  transform: rotate(45deg);
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.faq-answer p, .faq-answer ol, .faq-answer li {
+  color: rgba(255,255,255,0.75);
+  font-family: Inter, sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  padding-bottom: 1.25rem;
+  margin: 0;
+}
+.faq-answer ol {
+  padding-left: 1.5rem;
+}
+.faq-answer li {
+  padding-bottom: 0.25rem;
+}
+
+/* ============================================
+   Каталог объектов недвижимости / Property catalog
+   ============================================ */
+.section-properties {
+  background-color: #111;
+  padding: 5rem 0;
+}
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+.property-card {
+  background: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+.property-cover {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.property-cover-placeholder {
+  width: 100%;
+  height: 220px;
+  background: #2a2a2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-size: 0.85rem;
+}
+.property-body {
+  padding: 1.5rem;
+}
+.property-location {
+  font-size: 0.8125rem;
+  color: #c9a96e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+.property-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+.property-price {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 1rem;
+}
+.property-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+.property-highlights li {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.65);
+  padding: 0.2rem 0 0.2rem 1.25rem;
+  position: relative;
+}
+.property-highlights li::before {
+  content: '\2713';
+  position: absolute;
+  left: 0;
+  color: #c9a96e;
+}
+.property-summary {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+.property-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.btn-detail {
+  flex: 1;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  font-family: Inter, sans-serif;
+  font-size: 0.875rem;
+  padding: 0.625rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-detail:hover {
+  border-color: #c9a96e;
+  color: #c9a96e;
+}
+.btn-whatsapp-prop {
+  flex: 1;
+  background: #25D366;
+  border: none;
+  color: #fff;
+  font-family: Inter, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.625rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.btn-whatsapp-prop:hover {
+  background: #20ba59;
+}
+.property-details-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  margin-top: 1.25rem;
+}
+.property-details-inner {
+  padding: 1.25rem;
+}
+.property-details-inner p {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.property-specs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+.property-specs tr {
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.property-specs td {
+  padding: 0.5rem 0;
+  color: rgba(255,255,255,0.7);
+}
+.property-specs td:first-child {
+  color: rgba(255,255,255,0.4);
+  width: 45%;
+}

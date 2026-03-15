@@ -1,0 +1,73 @@
+{
+  "properties": [
+    {
+      "id": "obj-001",
+      "title": "Saniertes Bestandsobjekt",
+      "location": "Augsburg, Bayern",
+      "priceRange": "609.000 – 980.000 €",
+      "cover": "images/properties/obj-001/cover.jpg",
+      "gallery": [],
+      "highlights": [
+        "11 % jährliche Abschreibung",
+        "Hochwertig kernsaniert",
+        "Steueroptimiertes Investment"
+      ],
+      "summary": "Kernsaniertes Mehrfamilienhaus in gefragter Lage mit attraktiver Abschreibung und langfristigem Wertsteigerungspotenzial.",
+      "details": {
+        "type": "Mehrfamilienhaus",
+        "area": "Diverse Einheiten",
+        "year": "Kernsaniert",
+        "mietrendite": "ca. 5 %",
+        "afa": "11 % jährlich",
+        "description": "Hochwertig kernsaniertes Bestandsobjekt in Augsburg mit mehreren Wohneinheiten. Ideal für Kapitalanleger, die von erhöhter Abschreibung und stabiler Mietnachfrage profitieren möchten."
+      },
+      "active": true
+    },
+    {
+      "id": "obj-002",
+      "title": "Möblierte Studenten-WG",
+      "location": "Nürnberg, Bayern",
+      "priceRange": "269.000 – 419.000 €",
+      "cover": "images/properties/obj-002/cover.jpg",
+      "gallery": [],
+      "highlights": [
+        "6,89 % Mietrendite",
+        "Vollständig möbliert",
+        "Cashflow-Objekt"
+      ],
+      "summary": "Vollständig möblierte Studenten-WG mit überdurchschnittlicher Mietrendite und sofortigem Cashflow.",
+      "details": {
+        "type": "Wohnung (WG)",
+        "area": "Möbliert",
+        "year": "Bestand",
+        "mietrendite": "6,89 %",
+        "afa": "Standard",
+        "description": "Attraktives Cashflow-Objekt in Nürnberg. Vollständig möblierte Studentenwohnung mit bestehenden Mietverträgen. Hohe Nachfrage durch Universitätsnähe sorgt für stabile Einnahmen."
+      },
+      "active": true
+    },
+    {
+      "id": "obj-003",
+      "title": "KfW 40 QNG Neubau",
+      "location": "Achern, Baden-Württemberg",
+      "priceRange": "590.000 – 650.000 €",
+      "cover": "images/properties/obj-003/cover.jpg",
+      "gallery": [],
+      "highlights": [
+        "Staatlich gefördert",
+        "Hochwertiger Neubau",
+        "Inkl. Sonderabschreibung"
+      ],
+      "summary": "Staatlich geförderter KfW-40-Neubau mit Qualitätssiegel und attraktiver Sonderabschreibung.",
+      "details": {
+        "type": "Neubau-Wohnanlage",
+        "area": "Diverse Einheiten",
+        "year": "Neubau",
+        "mietrendite": "ca. 4,5 %",
+        "afa": "Sonderabschreibung (§ 7b EStG)",
+        "description": "Hochwertiger Neubau in Achern mit KfW-40-Standard und QNG-Siegel. Staatliche Förderung durch günstige KfW-Darlehen und zusätzliche Sonderabschreibung machen dieses Objekt besonders attraktiv für steueroptimierte Investments."
+      },
+      "active": true
+    }
+  ]
+}
