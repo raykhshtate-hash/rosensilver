@@ -6,17 +6,22 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://www.rosensilver.de/services.html</loc>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://www.rosensilver.de/real-estate.html</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://www.rosensilver.de/anlagestrategien.html</loc>
+    <loc>https://www.rosensilver.de/team.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://www.rosensilver.de/sachwerte.html</loc>
+    <loc>https://www.rosensilver.de/faq.html</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
