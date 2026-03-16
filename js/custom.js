@@ -34,13 +34,19 @@ function renderProperties() {
       data.properties.filter(function(p) { return p.active; }).forEach(function(p) {
         var waText = encodeURIComponent('Guten Tag, ich interessiere mich für das Objekt: ' + p.title + ' in ' + p.location + '. Bitte kontaktieren Sie mich.');
         var waUrl = 'https://wa.me/4915225943260?text=' + waText;
-        var specsRows = [
+        var specsDef = [
           ['Art', p.details.type],
           ['Fläche', p.details.area],
+          ['Zimmer', p.details.rooms],
+          ['Etagen', p.details.floor],
           ['Zustand', p.details.year],
+          ['Heizung', p.details.heating],
           ['Mietrendite', p.details.mietrendite],
           ['AfA', p.details.afa]
-        ].map(function(row) {
+        ];
+        var specsRows = specsDef.filter(function(row) {
+          return row[1];
+        }).map(function(row) {
           return '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td></tr>';
         }).join('');
 
@@ -69,6 +75,20 @@ function renderProperties() {
             '</div>' +
             '<div class="property-details-panel">' +
               '<div class="property-details-inner">' +
+                (p.gallery && p.gallery.length ? '<div class="property-gallery" data-index="0">' +
+                  '<div class="gallery-track">' +
+                    p.gallery.map(function(img, i) {
+                      return '<img src="' + img + '" alt="' + p.title + ' Foto ' + (i+1) + '" class="gallery-img' + (i === 0 ? ' active' : '') + '" loading="lazy">';
+                    }).join('') +
+                  '</div>' +
+                  '<button class="gallery-prev" onclick="galleryNav(this,-1)">&#8249;</button>' +
+                  '<button class="gallery-next" onclick="galleryNav(this,1)">&#8250;</button>' +
+                  '<div class="gallery-dots">' +
+                    p.gallery.map(function(_, i) {
+                      return '<span class="gallery-dot' + (i === 0 ? ' active' : '') + '" onclick="galleryGo(this,' + i + ')"></span>';
+                    }).join('') +
+                  '</div>' +
+                '</div>' : '') +
                 '<p>' + p.details.description + '</p>' +
                 '<table class="property-specs"><tbody>' + specsRows + '</tbody></table>' +
               '</div>' +
@@ -94,6 +114,30 @@ function toggleDetail(btn) {
     btn.setAttribute('data-expanded', 'true');
     btn.textContent = 'Weniger anzeigen';
     panel.style.maxHeight = panel.scrollHeight + 'px';
+  }
+}
+
+function galleryNav(btn, dir) {
+  var gallery = btn.closest('.property-gallery');
+  var imgs = gallery.querySelectorAll('.gallery-img');
+  var dots = gallery.querySelectorAll('.gallery-dot');
+  var idx = parseInt(gallery.getAttribute('data-index'), 10);
+  idx = (idx + dir + imgs.length) % imgs.length;
+  galleryShow(gallery, imgs, dots, idx);
+}
+
+function galleryGo(dot, idx) {
+  var gallery = dot.closest('.property-gallery');
+  var imgs = gallery.querySelectorAll('.gallery-img');
+  var dots = gallery.querySelectorAll('.gallery-dot');
+  galleryShow(gallery, imgs, dots, idx);
+}
+
+function galleryShow(gallery, imgs, dots, idx) {
+  gallery.setAttribute('data-index', idx);
+  for (var i = 0; i < imgs.length; i++) {
+    imgs[i].classList.toggle('active', i === idx);
+    if (dots[i]) dots[i].classList.toggle('active', i === idx);
   }
 }
 

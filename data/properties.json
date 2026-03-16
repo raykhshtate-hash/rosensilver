@@ -68,6 +68,40 @@
         "description": "Hochwertiger Neubau in Achern mit KfW-40-Standard und QNG-Siegel. Staatliche Förderung durch günstige KfW-Darlehen und zusätzliche Sonderabschreibung machen dieses Objekt besonders attraktiv für steueroptimierte Investments."
       },
       "active": true
+    },
+    {
+      "id": "obj-004",
+      "title": "BELLA CASA – Neubau-Reihenhaus",
+      "location": "Neu-Anspach, Taunus",
+      "priceRange": "565.000 €",
+      "cover": "images/properties/obj-004/03.jpg",
+      "gallery": [
+        "images/properties/obj-004/01.jpg",
+        "images/properties/obj-004/02.jpg",
+        "images/properties/obj-004/03.jpg",
+        "images/properties/obj-004/04.jpg",
+        "images/properties/obj-004/05.jpg",
+        "images/properties/obj-004/06.jpg",
+        "images/properties/obj-004/07.jpg"
+      ],
+      "highlights": [
+        "KfW-Förderung bis 250.000 €",
+        "QNG 40 Hochenergetische Bauweise",
+        "Grundstück im Kaufpreis enthalten"
+      ],
+      "summary": "Modernes Neubau-Reihenhaus in Neu-Anspach mit 120 m² Wohnfläche, 4 Zimmern und hochwertiger Innenausstattung. Festpreis inkl. Grundstück.",
+      "details": {
+        "type": "Reihenendhaus",
+        "area": "120 m² Wohnfläche / 304 m² Grundstück",
+        "rooms": "4 Zimmer, 3 Schlafzimmer, 2 Bäder",
+        "floor": "2 Etagen",
+        "year": "Neubau 2026",
+        "heating": "Wärmepumpe",
+        "mietrendite": "Eigennutzung / Kapitalanlage",
+        "afa": "KfW-Förderung bis 250.000 €",
+        "description": "BELLA CASA — ein Projekt der Rosen & Silver Finance Consulting KG. Dieses moderne und nachhaltige Haus mit 120 m² Wohnfläche und 4 Zimmern befindet sich in Neu-Anspach. Das Haus wurde mit hochwertiger Innenausstattung versehen und bietet auf zwei Etagen viel Platz für die ganze Familie. Es verfügt über einen großen hellen Wohnbereich und eine durchdachte Raumaufteilung. Das Grundstück umfasst ca. 304 m² und bietet Potenzial für Gartengestaltung. Ein Stellplatz ist vorhanden und gehört zum Haus. Festpreis — keine weiteren Arbeiten erforderlich, sofort bezugsfertig nach Übergabe. Highlights: Schadstoffgeprüfte Produkte, nachhaltige Materialwahl, negative CO2-Emissionen, ressourcenschonende Bauweise. Lage: Neu-Anspach im Taunus, Bad Homburg in 9 km erreichbar, sehr gute Anbindung an Frankfurt am Main."
+      },
+      "active": true
     }
   ]
 }
