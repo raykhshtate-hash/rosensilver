@@ -33,6 +33,8 @@
 .faq-list {
   max-width: 800px;
   margin: 3rem auto 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
 }
 .faq-item {
   border-bottom: 1px solid rgba(0,0,0,0.1) !important;
@@ -93,7 +95,7 @@
    Белый фон, чёрный текст
    ============================================ */
 .section-properties {
-  background-color: #111 !important;
+  background-color: #ffffff !important;
   padding: 5rem 0;
 }
 .properties-grid {
@@ -263,7 +265,8 @@
 }
 .service-card {
   background: #f4f4f4 !important;
-  border: 1px solid rgba(0,0,0,0.1) !important;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-top: 3px solid #c9a96e;
   border-radius: 4px;
   padding: 2rem 1.5rem;
   flex: 0 0 calc(20% - 1.2rem);
@@ -312,7 +315,7 @@
   background: #fff !important;
   border: 1px solid rgba(0,0,0,0.1);
   border-radius: 6px;
-  overflow: hidden;
+  overflow: visible;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .team-card:hover {
@@ -327,6 +330,7 @@
   display: block;
   filter: grayscale(15%);
   transition: filter 0.3s ease;
+  border-radius: 6px 6px 0 0;
 }
 .team-card:hover .team-photo {
   filter: grayscale(0%);
@@ -360,7 +364,7 @@
 .section-properties .heading-style-h3-2,
 .section-properties .text-size-small-3,
 .section-properties .margin-bottom-2 {
-  color: #fff !important;
+  color: #000 !important;
 }
 
 /* ============================================
