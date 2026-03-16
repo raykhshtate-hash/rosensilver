@@ -3,6 +3,19 @@
 /* Белый фон, чёрный текст / White background, black text */
 
 /* ============================================
+   Глобальный запрет горизонтального скролла
+   Global horizontal overflow prevention
+   ============================================ */
+html, body, .page-wrapper {
+  max-width: 100vw !important;
+  overflow-x: hidden !important;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================
    WhatsApp плавающая кнопка / WhatsApp floating button
    ============================================ */
 .whatsapp-float {
@@ -413,6 +426,13 @@
   }
   .team-photo {
     aspect-ratio: 3 / 2;
+    max-width: 100%;
+  }
+  .team-card {
+    max-width: 100%;
+  }
+  .team-card div[style*="background:#ffffff"] {
+    text-align: center;
   }
   .whatsapp-float {
     width: 50px;
