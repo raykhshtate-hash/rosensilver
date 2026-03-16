@@ -4,6 +4,7 @@
 Сайт инвестиционной компании Rosen & Silver KG Investment Partners.
 Домен: https://www.rosensilver.de
 Статический HTML/CSS/JS, экспортированный из Webflow.
+GitHub: https://github.com/raykhshtate-hash/rosensilver (ветки: main, dev)
 
 ## Sprint 1 — ЗАВЕРШЁН
 Все задачи выполнены:
@@ -127,3 +128,5 @@ node mobile-final-qa.js   # Mobile 375px + скриншоты
 ```bash
 npx playwright screenshot --viewport-size "1400,900" http://localhost:8000/page.html screenshots/name.png
 ```
+
+
