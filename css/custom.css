@@ -420,19 +420,34 @@ img {
   .service-card {
     flex: 0 0 100%;
   }
+  /* Team section mobile — centered cards with padding */
+  .f-container-regular {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
   .team-grid {
     grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  .team-photo {
-    aspect-ratio: 3 / 2;
-    max-width: 100%;
+    gap: 30px;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
   }
   .team-card {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  .team-photo {
+    aspect-ratio: 4 / 5;
     max-width: 100%;
+    width: 100%;
   }
   .team-card div[style*="background:#ffffff"] {
     text-align: center;
+  }
+  /* Header area padding on mobile */
+  .uui-page-padding {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
   }
   .whatsapp-float {
     width: 50px;
